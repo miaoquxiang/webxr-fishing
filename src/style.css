@@ -206,3 +206,54 @@ html[data-scene=bay] nav .compass-launch {
   background:linear-gradient(135deg,#405b58,#2c4648);border:1px solid #6d847b;color:#dfd6bd;
   font-weight:650;font-size:16px;padding:9px 17px;
 }
+
+@media (min-height: 560px) {
+  html[data-scene=bay] nav .compass-launch {
+    position: fixed;
+    left: min(var(--compass-x), calc(100% - 64px));
+    top: var(--compass-y);
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 701px) {
+  html[data-scene=bay][data-page=menu] #game-overlay:not([hidden]) {
+    --menu-top: 94px;
+    top: var(--menu-top);
+    transform: none;
+    max-height: min(72vh, calc(100vh - var(--menu-top) - 24px));
+  }
+}
+
+@media (min-width: 701px) and (min-height: 560px) {
+  html[data-scene=bay][data-page=menu] #game-overlay:not([hidden]) {
+    --menu-top: calc(var(--compass-y) + 36px);
+  }
+}
+
+.brand-home { display: none; }
+
+@media (min-width: 701px) and (hover: hover) and (pointer: fine) {
+  html[data-scene=bay] .brand-home {
+    display: inline-flex;
+    position: fixed;
+    right: 4vw;
+    bottom: 32px;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 7px 11px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    background: transparent;
+    color: #a0c7c4;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  html[data-scene=bay] .brand-home:hover {
+    background: #1b3c4b;
+    color: #f7f0db;
+  }
+}

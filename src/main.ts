@@ -886,6 +886,9 @@ async function start() {
     css.setProperty('--shore-x',at.x+'px');css.setProperty('--shore-y',at.y+'px');
     css.setProperty('--shore-width',2*Math.abs(edge.x-at.x)+'px');
     const score=pixel(shoreScore.mesh.getWorldPosition(new THREE.Vector3()));
+    const compassAt=pixel(shore.localToWorld(new THREE.Vector3(WIDE_BAY.outer.x+.18,shoreScore.mesh.position.y,0)));
+    css.setProperty('--compass-x',compassAt.x+'px');
+    css.setProperty('--compass-y',compassAt.y+'px');
     const c=shoreScore.canvas;
     c.style.left=score.x+'px';c.style.top=score.y+'px';
     c.style.width=`clamp(106px,${Math.abs(edge.x-at.x)*1.23/1.32}px,260px)`;
@@ -982,7 +985,7 @@ async function start() {
       pond.position.z-=distance;
       pond.position.y=floorY-wideBaseBottom*scale;
     }else{
-      pond.position.set(0,-down*distance,-distance);
+      pond.position.set(0,-.32*down*distance,-distance);
       desktopCamera();
     }
     placeShore();
