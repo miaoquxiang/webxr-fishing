@@ -1,0 +1,29 @@
+{
+  "name": "rayneo-fishing-webxr",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/patch-three-pmrem.mjs",
+    "dev": "node scripts/patch-three-pmrem.mjs && vite --host 127.0.0.1",
+    "build": "node scripts/patch-three-pmrem.mjs && tsc --noEmit && vite build",
+    "test": "vitest run",
+    "test:pmrem": "node scripts/test-pmrem-specialization.mjs",
+    "assets": "python scripts/fetch-assets.py",
+    "assets:art": "node scripts/build-art-sample.mjs",
+    "assets:refined": "node scripts/build-clownfish-refined.mjs && node scripts/build-fish-refined.mjs",
+    "assets:candidates": "node scripts/build-art-candidates.mjs && node scripts/build-fish-refined.mjs"
+  },
+  "dependencies": {
+    "three": "0.184.0",
+    "iwer": "2.8.0"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vitest": "5.1.0",
+    "@types/three": "0.184.0",
+    "@types/webxr": "0.5.24",
+    "@playwright/test": "1.58.2"
+  }
+}

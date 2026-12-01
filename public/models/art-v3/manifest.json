@@ -1,0 +1,24 @@
+{
+  "id": "clownfish",
+  "path": "/models/art-v3/clownfish.glb",
+  "bytes": 661248,
+  "sha256": "0895b23e2748fd9b00b6ce02bb6ac52bbdc072408ad29e868402fa988576da6a",
+  "author": "RayNeo Fishing project",
+  "license": "Project original; no external art",
+  "source": "scripts/build-clownfish-refined.mjs",
+  "animations": [
+    "Swimming_Normal"
+  ],
+  "bounds": {
+    "min": [
+      -0.5149999994039536,
+      -0.4465909004211426,
+      -1.1949999892711638
+    ],
+    "max": [
+      0.5149999994039536,
+      0.5492557287216187,
+      0.7867563962936401
+    ]
+  }
+}

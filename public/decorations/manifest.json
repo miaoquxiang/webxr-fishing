@@ -1,0 +1,56 @@
+[
+  {
+    "id": "coral",
+    "url": "https://static.poly.pizza/a9cdd3fc-df4b-437d-a3a0-c12cda93e250.glb",
+    "source": "https://poly.pizza/bundle/Coral-Reef-Kit-ghN8EmbYa6",
+    "author": "MiniPoly",
+    "license": "CC0-1.0",
+    "bytes": 395956,
+    "sha256": "6e88ef745c36a30e62c251c6d4a5f99d072d241cb7ac42263aac81bbaf3687f0"
+  },
+  {
+    "id": "reef",
+    "url": "https://static.poly.pizza/0ef11bee-3c20-4ad9-b285-963f2ebe45e1.glb",
+    "source": "https://poly.pizza/bundle/Coral-Reef-Kit-ghN8EmbYa6",
+    "author": "MiniPoly",
+    "license": "CC-BY-3.0",
+    "bytes": 195076,
+    "sha256": "cf48b4acd7bf5fd98372db03bedc484cde204786059bec02ff3e890c7544574a"
+  },
+  {
+    "id": "shell",
+    "url": "https://static.poly.pizza/5df7d686-c031-49b6-866f-60429ea419f7.glb",
+    "source": "https://poly.pizza/m/eWHAc3Pq8z",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "bytes": 8768,
+    "sha256": "f8817117d11677a55e296b6acc16cb3078c7021e18df57e4133c0a6fc8eb9b3d"
+  },
+  {
+    "id": "rock",
+    "url": "https://static.poly.pizza/20532d7c-3439-4b4b-8593-96f3f3d2eeaf.glb",
+    "source": "https://poly.pizza/bundle/Pirate-kit-0q5ulmIYqQ",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "bytes": 28468,
+    "sha256": "36671374f0c72e04197fcfe9143c14422511289966c59b67c431f84f36668cb0"
+  },
+  {
+    "id": "chest",
+    "url": "https://static.poly.pizza/f7fc0549-9b29-4f22-b173-64e981c5ec5d.glb",
+    "source": "https://poly.pizza/bundle/Pirate-kit-0q5ulmIYqQ",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "bytes": 307684,
+    "sha256": "4f058bdbbed18fa89078637c1f3ef4c8097fb74f4d406c5586e474bebe4604d3"
+  },
+  {
+    "id": "barrel",
+    "url": "https://static.poly.pizza/bb7f786f-2204-4dac-afe8-4d47243a3ac2.glb",
+    "source": "https://poly.pizza/bundle/Pirate-kit-0q5ulmIYqQ",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "bytes": 39524,
+    "sha256": "56c23f93dbab96234d7d77a5bd39234dc56fe7cca4632ecc6ca5d7ae00a3b997"
+  }
+]

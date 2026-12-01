@@ -1,0 +1,25 @@
+{
+  "width": 768,
+  "height": 1024,
+  "type": 1016,
+  "format": 1023,
+  "mapping": 306,
+  "colorSpace": "srgb-linear",
+  "readError": 0,
+  "nonfinite": 0,
+  "nonzero": 2131968,
+  "maxDifference": 0,
+  "differentBytes": 0,
+  "sha256": "0312b431007b01cdff5888325312aaddb923f620b7376aed018160dde7d59a8a",
+  "bytes": 6291456,
+  "browser": "157.0.8103.78",
+  "generator": "Three.js 0.184.0 RoomEnvironment, PMREM fromScene sigma=.04 size=256; project precision patch",
+  "file": "room.pmrem",
+  "encoding": "gzip compressed little-endian RGBA16F",
+  "compressedBytes": 1187485,
+  "compressedSha256": "fc8e0a54efedd78fe9a9497f89fdd2d62832c3f63f6d7fae10935c48f7675685",
+  "sources": {
+    "node_modules/three/examples/jsm/environments/RoomEnvironment.js": "55f466192cc84298755a424c5e040345006b2ee1455589b3b54126c2ea4123f4",
+    "node_modules/three/src/extras/PMREMGenerator.js": "d77058bc455f68d91981af82a785ebdce9f3d3fdcb862f39e04db96d66a3c201"
+  }
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "id": "clownfish",
+    "url": "https://static.poly.pizza/f28280ed-888d-4d9b-9d13-af2baf36b749.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "sha256": "d1d0b1f83848337299ef163b7ec5b207b5c34e3933da1367000e1dcd6d856bf1",
+    "bytes": 166084,
+    "animations": [
+      "Fish_Armature|Attack",
+      "Fish_Armature|Death",
+      "Fish_Armature|Out_Of_Water",
+      "Fish_Armature|Swimming_Fast",
+      "Fish_Armature|Swimming_Impulse",
+      "Fish_Armature|Swimming_Normal"
+    ]
+  },
+  {
+    "id": "blue-tang",
+    "url": "https://static.poly.pizza/f282d1d7-cf41-48e0-bbdc-a9dd0472b2cf.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "sha256": "c1572e188ffa73ed61b2512acf1ee2231b83dc18b7f4d8b326edac320dfcbd93",
+    "bytes": 148440,
+    "animations": [
+      "Fish_Armature|Attack",
+      "Fish_Armature|Death",
+      "Fish_Armature|Out_Of_Water",
+      "Fish_Armature|Swimming_Fast",
+      "Fish_Armature|Swimming_Impulse",
+      "Fish_Armature|Swimming_Normal"
+    ]
+  },
+  {
+    "id": "yellow-tang",
+    "url": "https://static.poly.pizza/ace51e9d-d61b-4477-834a-8e6d0361c6a6.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "sha256": "c5724eae43799510667e24d2f32508363cb52e5f57853880257e148bfaaadbcf",
+    "bytes": 146644,
+    "animations": [
+      "Fish_Armature|Attack",
+      "Fish_Armature|Death",
+      "Fish_Armature|Out_Of_Water",
+      "Fish_Armature|Swimming_Fast",
+      "Fish_Armature|Swimming_Impulse",
+      "Fish_Armature|Swimming_Normal"
+    ]
+  },
+  {
+    "id": "cardinal",
+    "url": "https://static.poly.pizza/635431b0-7855-4f60-bd33-e79ade18ee6a.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "sha256": "33753dc7fbff96825b2e2721cd659c11289598e0474f1d26130dfdcff67647bb",
+    "bytes": 150832,
+    "animations": [
+      "Fish_Armature|Attack",
+      "Fish_Armature|Death",
+      "Fish_Armature|Out_Of_Water",
+      "Fish_Armature|Swimming_Fast",
+      "Fish_Armature|Swimming_Impulse",
+      "Fish_Armature|Swimming_Normal"
+    ]
+  },
+  {
+    "id": "puffer",
+    "url": "https://static.poly.pizza/2b8ee3e9-9fa3-458a-91a8-3d356dc8e6a5.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "sha256": "6495c2e5197323838449587677b0a29f1301677c259d875efb968701f0eeded7",
+    "bytes": 238584,
+    "animations": [
+      "Fish_Armature|Attack",
+      "Fish_Armature|Death",
+      "Fish_Armature|Out_Of_Water",
+      "Fish_Armature|Swimming_Fast",
+      "Fish_Armature|Swimming_Impulse",
+      "Fish_Armature|Swimming_Normal"
+    ]
+  },
+  {
+    "id": "swordfish",
+    "url": "https://static.poly.pizza/4400228c-a051-4f95-9b59-1293d0754ddd.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "sha256": "db7771638680c54c012fda0de84e2ab264bcb5a50e06d8b811ffcc30b75c19fa",
+    "bytes": 150640,
+    "animations": [
+      "Fish_Armature|Attack",
+      "Fish_Armature|Death",
+      "Fish_Armature|Out_Of_Water",
+      "Fish_Armature|Swimming_Fast",
+      "Fish_Armature|Swimming_Impulse",
+      "Fish_Armature|Swimming_Normal"
+    ]
+  },
+  {
+    "id": "shark",
+    "url": "https://static.poly.pizza/fdcb48e0-c02a-431d-a648-6a3b11e54f82.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "sha256": "c6a8b6e3baefd2a8e324e11c449366ca14d1be152c65643d2347baf50e243ba6",
+    "bytes": 142700,
+    "animations": [
+      "Fish_Armature|Attack",
+      "Fish_Armature|Death",
+      "Fish_Armature|Out_Of_Water",
+      "Fish_Armature|Swimming_Fast",
+      "Fish_Armature|Swimming_Impulse",
+      "Fish_Armature|Swimming_Normal"
+    ]
+  },
+  {
+    "id": "manta",
+    "url": "https://static.poly.pizza/32b4e08e-4605-4356-8bd3-e0cf32335a0f.glb",
+    "author": "Quaternius",
+    "license": "CC0-1.0",
+    "sha256": "32597a7752bac30dfceec15d2702e1fe4065f1f5cccc7ddd8e8196cb6fc2d51b",
+    "bytes": 101788,
+    "animations": [
+      "Armature|Swim"
+    ]
+  }
+]

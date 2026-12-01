@@ -1,0 +1,248 @@
+[
+  {
+    "id": "shark",
+    "kind": "fish",
+    "path": "/models/art-v3/shark.glb",
+    "bytes": 862312,
+    "sha256": "475db42c115848a506cfcffd8d48d7517f9f49704d81e31d0e8c9f0ff4c971bc",
+    "triangles": 25392,
+    "skinnedMeshes": 1,
+    "animationTracks": 5,
+    "joints": [
+      "body_sway",
+      "tail",
+      "tail_tip",
+      "fin_left",
+      "fin_right"
+    ],
+    "animations": [
+      "Swimming_Normal"
+    ],
+    "author": "RayNeo Fishing project",
+    "source": "scripts/build-fish-refined.mjs",
+    "license": "Project original; no external art",
+    "bounds": {
+      "min": [
+        -0.6800000071525574,
+        -0.33160001039505005,
+        -1.4199999570846558
+      ],
+      "max": [
+        0.6800000071525574,
+        0.5630578994750977,
+        0.9700000286102295
+      ]
+    }
+  },
+  {
+    "id": "manta",
+    "kind": "fish",
+    "path": "/models/art-v3/manta.glb",
+    "bytes": 953228,
+    "sha256": "4845ba42b2a67f12f4cc5301072273d5a94f9ee99dfff1f046ed5cb8d1821786",
+    "triangles": 26336,
+    "skinnedMeshes": 1,
+    "animationTracks": 6,
+    "joints": [
+      "fin_left",
+      "fin_right",
+      "wingtip_left",
+      "wingtip_right",
+      "tail",
+      "tail_tip"
+    ],
+    "animations": [
+      "Swimming_Normal"
+    ],
+    "author": "RayNeo Fishing project",
+    "source": "scripts/build-fish-refined.mjs",
+    "license": "Project original; no external art",
+    "bounds": {
+      "min": [
+        -1.2999999523162842,
+        -0.07199999690055847,
+        -1.8302507400512695
+      ],
+      "max": [
+        1.2999999523162842,
+        0.143722802400589,
+        0.6706154942512512
+      ]
+    }
+  },
+  {
+    "id": "puffer",
+    "kind": "fish",
+    "path": "/models/art-v3/puffer.glb",
+    "bytes": 1612688,
+    "sha256": "2d427bfe91d9db586ab3acf08fe526e8e152f7fe5d9e52ffde6fca17c1f1c115",
+    "triangles": 43756,
+    "skinnedMeshes": 1,
+    "animationTracks": 5,
+    "joints": [
+      "body_sway",
+      "tail",
+      "tail_tip",
+      "fin_left",
+      "fin_right"
+    ],
+    "animations": [
+      "Swimming_Normal"
+    ],
+    "author": "RayNeo Fishing project",
+    "source": "scripts/build-fish-refined.mjs",
+    "license": "Project original; no external art",
+    "bounds": {
+      "min": [
+        -0.603600025177002,
+        -0.46564698219299316,
+        -1.1399999856948853
+      ],
+      "max": [
+        0.603600025177002,
+        0.49232926964759827,
+        0.7757577896118164
+      ]
+    }
+  },
+  {
+    "id": "blue-tang",
+    "kind": "fish",
+    "path": "/models/art-v3/blue-tang.glb",
+    "bytes": 1515716,
+    "sha256": "408bba0455737850f5b12c9afbfc391b2ab97305c5f1a8426c4dd9ba1a3dc60a",
+    "triangles": 43008,
+    "skinnedMeshes": 1,
+    "animationTracks": 5,
+    "joints": [
+      "body_sway",
+      "tail",
+      "tail_tip",
+      "fin_left",
+      "fin_right"
+    ],
+    "animations": [
+      "Swimming_Normal"
+    ],
+    "author": "RayNeo Fishing project",
+    "source": "scripts/build-fish-refined.mjs",
+    "license": "Project original; no external art",
+    "bounds": {
+      "min": [
+        -0.41040000319480896,
+        -0.4764445126056671,
+        -1.2100000381469727
+      ],
+      "max": [
+        0.41040000319480896,
+        0.5124098062515259,
+        0.7743304967880249
+      ]
+    }
+  },
+  {
+    "id": "yellow-tang",
+    "kind": "fish",
+    "path": "/models/art-v3/yellow-tang.glb",
+    "bytes": 1515748,
+    "sha256": "68f7b5bcfd6b9dc391fa9d6fc7b2a4eec50a4722395a29c82927d741a2360b92",
+    "triangles": 43008,
+    "skinnedMeshes": 1,
+    "animationTracks": 5,
+    "joints": [
+      "body_sway",
+      "tail",
+      "tail_tip",
+      "fin_left",
+      "fin_right"
+    ],
+    "animations": [
+      "Swimming_Normal"
+    ],
+    "author": "RayNeo Fishing project",
+    "source": "scripts/build-fish-refined.mjs",
+    "license": "Project original; no external art",
+    "bounds": {
+      "min": [
+        -0.4059999883174896,
+        -0.5965232849121094,
+        -1.2100000381469727
+      ],
+      "max": [
+        0.4059999883174896,
+        0.6504712700843811,
+        0.7743304967880249
+      ]
+    }
+  },
+  {
+    "id": "cardinal",
+    "kind": "fish",
+    "path": "/models/art-v3/cardinal.glb",
+    "bytes": 1515728,
+    "sha256": "aefe7c97fd1e6b46a95fca6fb72faaaebe227b5e8edde397c3fbe18b6fa5d00f",
+    "triangles": 43008,
+    "skinnedMeshes": 1,
+    "animationTracks": 5,
+    "joints": [
+      "body_sway",
+      "tail",
+      "tail_tip",
+      "fin_left",
+      "fin_right"
+    ],
+    "animations": [
+      "Swimming_Normal"
+    ],
+    "author": "RayNeo Fishing project",
+    "source": "scripts/build-fish-refined.mjs",
+    "license": "Project original; no external art",
+    "bounds": {
+      "min": [
+        -0.4235999882221222,
+        -0.45235785841941833,
+        -1.2100000381469727
+      ],
+      "max": [
+        0.4235999882221222,
+        0.5297183394432068,
+        0.7743304967880249
+      ]
+    }
+  },
+  {
+    "id": "swordfish",
+    "kind": "fish",
+    "path": "/models/art-v3/swordfish.glb",
+    "bytes": 1440172,
+    "sha256": "7529bd9593b28ef36164708da2c95fdf72b0c9c8c476b1e6c4765be035269d82",
+    "triangles": 40824,
+    "skinnedMeshes": 1,
+    "animationTracks": 5,
+    "joints": [
+      "body_sway",
+      "tail",
+      "tail_tip",
+      "fin_left",
+      "fin_right"
+    ],
+    "animations": [
+      "Swimming_Normal"
+    ],
+    "author": "RayNeo Fishing project",
+    "source": "scripts/build-fish-refined.mjs",
+    "license": "Project original; no external art",
+    "bounds": {
+      "min": [
+        -0.5899999737739563,
+        -0.3774999976158142,
+        -1.340000033378601
+      ],
+      "max": [
+        0.5899999737739563,
+        0.6309530209483916,
+        1.5099999904632568
+      ]
+    }
+  }
+]

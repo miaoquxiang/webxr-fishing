@@ -1,0 +1,321 @@
+[
+  {
+    "id": "blue-tang",
+    "kind": "fish",
+    "path": "/models/art-v3/blue-tang.glb",
+    "bytes": 1515716,
+    "sha256": "408bba0455737850f5b12c9afbfc391b2ab97305c5f1a8426c4dd9ba1a3dc60a",
+    "triangles": 43008,
+    "skinnedMeshes": 1,
+    "animationTracks": 5,
+    "joints": [
+      "body_sway",
+      "tail",
+      "tail_tip",
+      "fin_left",
+      "fin_right"
+    ],
+    "animations": [
+      "Swimming_Normal"
+    ],
+    "author": "RayNeo Fishing project",
+    "source": "scripts/build-fish-refined.mjs",
+    "license": "Project original; no external art",
+    "bounds": {
+      "min": [
+        -0.41040000319480896,
+        -0.4764445126056671,
+        -1.2100000381469727
+      ],
+      "max": [
+        0.41040000319480896,
+        0.5124098062515259,
+        0.7743304967880249
+      ]
+    }
+  },
+  {
+    "id": "yellow-tang",
+    "kind": "fish",
+    "path": "/models/art-v3/yellow-tang.glb",
+    "bytes": 1515748,
+    "sha256": "68f7b5bcfd6b9dc391fa9d6fc7b2a4eec50a4722395a29c82927d741a2360b92",
+    "triangles": 43008,
+    "skinnedMeshes": 1,
+    "animationTracks": 5,
+    "joints": [
+      "body_sway",
+      "tail",
+      "tail_tip",
+      "fin_left",
+      "fin_right"
+    ],
+    "animations": [
+      "Swimming_Normal"
+    ],
+    "author": "RayNeo Fishing project",
+    "source": "scripts/build-fish-refined.mjs",
+    "license": "Project original; no external art",
+    "bounds": {
+      "min": [
+        -0.4059999883174896,
+        -0.5965232849121094,
+        -1.2100000381469727
+      ],
+      "max": [
+        0.4059999883174896,
+        0.6504712700843811,
+        0.7743304967880249
+      ]
+    }
+  },
+  {
+    "id": "cardinal",
+    "kind": "fish",
+    "path": "/models/art-v3/cardinal.glb",
+    "bytes": 1515728,
+    "sha256": "aefe7c97fd1e6b46a95fca6fb72faaaebe227b5e8edde397c3fbe18b6fa5d00f",
+    "triangles": 43008,
+    "skinnedMeshes": 1,
+    "animationTracks": 5,
+    "joints": [
+      "body_sway",
+      "tail",
+      "tail_tip",
+      "fin_left",
+      "fin_right"
+    ],
+    "animations": [
+      "Swimming_Normal"
+    ],
+    "author": "RayNeo Fishing project",
+    "source": "scripts/build-fish-refined.mjs",
+    "license": "Project original; no external art",
+    "bounds": {
+      "min": [
+        -0.4235999882221222,
+        -0.45235785841941833,
+        -1.2100000381469727
+      ],
+      "max": [
+        0.4235999882221222,
+        0.5297183394432068,
+        0.7743304967880249
+      ]
+    }
+  },
+  {
+    "id": "swordfish",
+    "kind": "fish",
+    "path": "/models/art-v3/swordfish.glb",
+    "bytes": 1440172,
+    "sha256": "7529bd9593b28ef36164708da2c95fdf72b0c9c8c476b1e6c4765be035269d82",
+    "triangles": 40824,
+    "skinnedMeshes": 1,
+    "animationTracks": 5,
+    "joints": [
+      "body_sway",
+      "tail",
+      "tail_tip",
+      "fin_left",
+      "fin_right"
+    ],
+    "animations": [
+      "Swimming_Normal"
+    ],
+    "author": "RayNeo Fishing project",
+    "source": "scripts/build-fish-refined.mjs",
+    "license": "Project original; no external art",
+    "bounds": {
+      "min": [
+        -0.5899999737739563,
+        -0.3774999976158142,
+        -1.340000033378601
+      ],
+      "max": [
+        0.5899999737739563,
+        0.6309530209483916,
+        1.5099999904632568
+      ]
+    }
+  },
+  {
+    "id": "shark",
+    "kind": "fish",
+    "path": "/models/art-v3/shark.glb",
+    "bytes": 862312,
+    "sha256": "475db42c115848a506cfcffd8d48d7517f9f49704d81e31d0e8c9f0ff4c971bc",
+    "triangles": 25392,
+    "skinnedMeshes": 1,
+    "animationTracks": 5,
+    "joints": [
+      "body_sway",
+      "tail",
+      "tail_tip",
+      "fin_left",
+      "fin_right"
+    ],
+    "animations": [
+      "Swimming_Normal"
+    ],
+    "author": "RayNeo Fishing project",
+    "source": "scripts/build-fish-refined.mjs",
+    "license": "Project original; no external art",
+    "bounds": {
+      "min": [
+        -0.6800000071525574,
+        -0.33160001039505005,
+        -1.4199999570846558
+      ],
+      "max": [
+        0.6800000071525574,
+        0.5630578994750977,
+        0.9700000286102295
+      ]
+    }
+  },
+  {
+    "id": "rock",
+    "kind": "decoration",
+    "path": "/decorations/art-candidates/rock.glb",
+    "bytes": 405960,
+    "sha256": "e644d24a88747348260202bb41353c353aca2a4b78cd5590c5db5386c1e605a7",
+    "triangles": 8072,
+    "bounds": {
+      "min": [
+        -0.6239091157913208,
+        -0.05012233927845955,
+        -0.4594297409057617
+      ],
+      "max": [
+        0.6655650734901428,
+        0.6301223635673523,
+        0.45373719930648804
+      ]
+    },
+    "animations": [],
+    "author": "RayNeo Fishing project",
+    "license": "Project original; no external art",
+    "status": "candidate; explicit art=next preview only; not default"
+  },
+  {
+    "id": "shell",
+    "kind": "decoration",
+    "path": "/decorations/art-candidates/shell.glb",
+    "bytes": 273368,
+    "sha256": "fdb6620fc1cf46cc2e356493f03d6810cf5716b1b6a45001df5efcf41291af70",
+    "triangles": 11040,
+    "bounds": {
+      "min": [
+        -0.6263128519058228,
+        -0.014999999664723873,
+        -0.5049999952316284
+      ],
+      "max": [
+        0.6263128519058228,
+        0.6975443363189697,
+        0.20000000298023224
+      ]
+    },
+    "animations": [],
+    "author": "RayNeo Fishing project",
+    "license": "Project original; no external art",
+    "status": "candidate; explicit art=next preview only; not default"
+  },
+  {
+    "id": "coral",
+    "kind": "decoration",
+    "path": "/decorations/art-candidates/coral.glb",
+    "bytes": 653160,
+    "sha256": "a0dec67885bf204aba852d92051f2667b089f0c2f161dd17b2a26e37017a603b",
+    "triangles": 18032,
+    "bounds": {
+      "min": [
+        -0.5,
+        -0.05000000074505806,
+        -0.37525323033332825
+      ],
+      "max": [
+        0.5,
+        0.7599999904632568,
+        0.4052358015298411
+      ]
+    },
+    "animations": [],
+    "author": "RayNeo Fishing project",
+    "license": "Project original; no external art",
+    "status": "candidate; explicit art=next preview only; not default"
+  },
+  {
+    "id": "barrel",
+    "kind": "decoration",
+    "path": "/decorations/art-candidates/barrel.glb",
+    "bytes": 340148,
+    "sha256": "61362eff95225b0372f22800a68061bb1d379b3cf737747cf486756f9d707427",
+    "triangles": 12712,
+    "bounds": {
+      "min": [
+        -0.41087740659713745,
+        0,
+        -0.41084784269332886
+      ],
+      "max": [
+        0.41087740659713745,
+        0.8658996820449829,
+        0.41084784269332886
+      ]
+    },
+    "animations": [],
+    "author": "RayNeo Fishing project",
+    "license": "Project original; no external art",
+    "status": "candidate; explicit art=next preview only; not default"
+  },
+  {
+    "id": "reef",
+    "kind": "decoration",
+    "path": "/decorations/art-candidates/reef.glb",
+    "bytes": 651328,
+    "sha256": "66ead673e4503e85f20f22424861f5bb8017180bfd5e2d8fb2f11646094fca2d",
+    "triangles": 17600,
+    "bounds": {
+      "min": [
+        -0.8769999742507935,
+        -0.07000000029802322,
+        -0.5630316138267517
+      ],
+      "max": [
+        0.8500000238418579,
+        0.7517771647529401,
+        0.5465428233146667
+      ]
+    },
+    "animations": [],
+    "author": "RayNeo Fishing project",
+    "license": "Project original; no external art",
+    "status": "candidate; explicit art=next preview only; not default"
+  },
+  {
+    "id": "chest",
+    "kind": "decoration",
+    "path": "/decorations/art-candidates/chest.glb",
+    "bytes": 301004,
+    "sha256": "06686ecb7982cf9f0c30afc0b6a631a0b32ba1ba4f8408454bd17e922c6d3dfc",
+    "triangles": 11436,
+    "bounds": {
+      "min": [
+        -0.4050000011920929,
+        0.009999996982514858,
+        -0.29100000858306885
+      ],
+      "max": [
+        0.4050000011920929,
+        0.7110000252723694,
+        0.30300000309944153
+      ]
+    },
+    "animations": [],
+    "author": "RayNeo Fishing project",
+    "license": "Project original; no external art",
+    "status": "candidate; explicit art=next preview only; not default"
+  }
+]

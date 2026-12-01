@@ -1,0 +1,35 @@
+[
+  {
+    "id": "clownfish",
+    "path": "/models/art-v2/clownfish.glb",
+    "bytes": 533712,
+    "sha256": "adb28222ed455980f313e0251d6e9fd62b2398d798650d99b02026fea8f1583d",
+    "author": "RayNeo Fishing project",
+    "license": "Project original; no external art",
+    "animations": [
+      "Swimming_Normal"
+    ]
+  },
+  {
+    "id": "puffer",
+    "path": "/models/art-v2/puffer.glb",
+    "bytes": 579932,
+    "sha256": "b411f76cc56e7c990eef0c48a4ed13da978cde7b9d0b01ac14b308ca10cc25ca",
+    "author": "RayNeo Fishing project",
+    "license": "Project original; no external art",
+    "animations": [
+      "Swimming_Normal"
+    ]
+  },
+  {
+    "id": "manta",
+    "path": "/models/art-v2/manta.glb",
+    "bytes": 446140,
+    "sha256": "939aeb821e07e1e106e8cb6b6dc8235f276d1c697dd963d6698f0e0bc7a263b6",
+    "author": "RayNeo Fishing project",
+    "license": "Project original; no external art",
+    "animations": [
+      "Swimming_Normal"
+    ]
+  }
+]
