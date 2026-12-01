@@ -8,4 +8,6 @@ Original assets in the paths above are licensed under CC BY 4.0. Credit the Tide
 
 Third-party assets retain their original license terms. See the asset credits for sources and modifications, including the CC BY 3.0 coral set by MiniPoly. The precomputed Three.js environment retains its associated MIT notices.
 
+`ui/tidal-fishing-cover.jpg` 是公开试玩版的画面截图。截图中的第三方素材沿用上面的许可和署名。 The cover is captured from the public demo. Third-party assets shown in it retain the licenses and credits above.
+
 试玩页的 GitHub Invertocat 图标是 GitHub, Inc. 的商标，作为源码链接标识使用。GitHub’s Invertocat trademark is used to link to the project repository. [GitHub Brand Toolkit](https://brand.github.com/foundations/logo)
